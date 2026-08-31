@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>위치 변경 (Location Change) — GPS 모의 위치 변경 앱</title>
+<meta name="description" content="Google 지도에서 탭 한 번으로 GPS 위치를 변경하고, 여러 지점을 잇는 경로를 자동으로 시뮬레이션하는 안드로이드 위치 변경 앱.">
+<link rel="icon" href="assets/icon/icon-512.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">
+      <img src="assets/icon/icon-512.png" alt="" class="brand-icon">
+      <span>위치 변경</span>
+    </a>
+    <nav class="site-nav">
+      <a href="#features">기능</a>
+      <a href="#screenshots">스크린샷</a>
+      <a href="#pricing">요금제</a>
+      <a href="#setup">사용 전 설정</a>
+      <a href="#contact">문의</a>
+    </nav>
+    <a class="btn btn-primary btn-small" href="#download">다운로드</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">Android · Google 지도 기반</p>
+        <h1>지도를 탭 한 번,<br>위치가 바뀝니다.</h1>
+        <p class="lead">
+          "위치 변경"은 기기의 GPS 위치를 원하는 좌표로 즉시 바꾸고, 여러 지점을 순서대로 연결한
+          경로를 자동으로 이동 시뮬레이션하는 개발/테스트용 모의 위치(Mock Location) 앱입니다.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#download">Google Play에서 다운로드</a>
+          <a class="btn btn-ghost" href="#features">기능 살펴보기</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="phone-frame">
+          <img src="assets/screenshots/01-location-mode.png" alt="지도에서 위치를 선택하는 위치 변경 모드 화면" loading="lazy">
+        </div>
+        <div class="phone-frame phone-frame--back">
+          <img src="assets/screenshots/03-route-mode.png" alt="여러 지점을 연결한 경로 이동 모드 화면" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="features">
+    <div class="wrap">
+      <h2>핵심 기능</h2>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">📍</div>
+          <h3>지도에서 즉시 위치 변경</h3>
+          <p>지도를 탭해 원하는 좌표로 바로 이동하거나, 위도·경도를 직접 입력해 정확한 위치로 변경할 수 있습니다.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">🧭</div>
+          <h3>경로 따라가기 시뮬레이션</h3>
+          <p>지도를 여러 번 탭해 웨이포인트를 순서대로 추가하고, 편도 · 왕복 · 순환 방식으로 경로를 따라 자동 이동시킬 수 있습니다. 이동 속도(km/h)는 시뮬레이션 도중에도 실시간으로 조절됩니다.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">⭐</div>
+          <h3>위치 · 경로 즐겨찾기</h3>
+          <p>자주 쓰는 위치와 경로를 이름을 붙여 저장하고, 거리·속도·예상 소요 시간을 한눈에 확인한 뒤 바로 적용할 수 있습니다.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">🌗</div>
+          <h3>다크 모드 지원</h3>
+          <p>시스템 설정 · 라이트 · 다크 3단계로 테마를 전환할 수 있으며, Google 지도에도 동일한 다크 스타일이 적용됩니다.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="screenshots" class="screenshots">
+    <div class="wrap">
+      <h2>스크린샷</h2>
+      <p class="section-sub">위치 변경 모드부터 경로 시뮬레이션, 즐겨찾기까지 — 실제 앱 화면입니다.</p>
+      <div class="screenshot-row">
+        <div class="phone-frame phone-frame--sm">
+          <img src="assets/screenshots/01-location-mode.png" alt="지도에서 위치를 선택하는 화면" loading="lazy">
+        </div>
+        <div class="phone-frame phone-frame--sm">
+          <img src="assets/screenshots/02-mock-active.png" alt="모의 위치가 적용되어 안드로이드 상태바에 Mock location 표시가 뜬 화면" loading="lazy">
+        </div>
+        <div class="phone-frame phone-frame--sm">
+          <img src="assets/screenshots/03-route-mode.png" alt="여러 지점을 연결한 경로 이동 모드 화면" loading="lazy">
+        </div>
+        <div class="phone-frame phone-frame--sm">
+          <img src="assets/screenshots/04-route-speed.png" alt="경로 이동 속도를 조절하는 화면" loading="lazy">
+        </div>
+        <div class="phone-frame phone-frame--sm">
+          <img src="assets/screenshots/05-favorites.png" alt="저장된 경로 즐겨찾기 목록 화면" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" class="pricing">
+    <div class="wrap">
+      <h2>요금제</h2>
+      <p class="section-sub">지도 · 좌표 입력 · 즐겨찾기는 항상 무료입니다.</p>
+      <div class="pricing-grid">
+        <article class="pricing-card">
+          <h3>무료</h3>
+          <p class="price">₩0</p>
+          <ul>
+            <li>지도에서 위치 변경 — 무제한</li>
+            <li>좌표 직접 입력 — 무제한</li>
+            <li>위치 · 경로 즐겨찾기 — 무제한</li>
+            <li>경로 따라가기 — 보상형 광고 시청 1회당 10분<br><span class="muted">(미리 적립 가능, 최대 1시간)</span></li>
+            <li>하단 배너 광고 표시</li>
+          </ul>
+        </article>
+        <article class="pricing-card pricing-card--highlight">
+          <p class="badge">추천</p>
+          <h3>프리미엄</h3>
+          <p class="price">월간 / 연간 구독</p>
+          <ul>
+            <li>모든 무료 기능 포함</li>
+            <li>경로 따라가기 — 무제한 이용</li>
+            <li>광고 완전 제거</li>
+            <li>Google Play 정기 결제로 언제든 해지 가능</li>
+          </ul>
+          <a class="btn btn-primary btn-block" href="#download">앱에서 구독 시작하기</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="setup" class="setup">
+    <div class="wrap">
+      <h2>사용 전 필수 설정</h2>
+      <p class="section-sub">이 앱은 Android의 "모의 위치(Mock Location)" 시스템 기능을 사용합니다. 실제 기기에서는 아래 설정이 먼저 필요합니다.</p>
+      <ol class="setup-steps">
+        <li><strong>설정 &gt; 휴대전화 정보 &gt; 빌드 번호</strong>를 7번 연속 탭해 개발자 옵션을 활성화합니다.</li>
+        <li><strong>설정 &gt; 개발자 옵션 &gt; 모의 위치 앱 선택</strong>에서 "위치 변경" 앱을 선택합니다.</li>
+        <li>앱을 실행한 뒤 위치 권한과 알림 권한을 허용합니다.</li>
+      </ol>
+      <p class="disclaimer">
+        본 앱은 개발·테스트 및 개인적인 용도를 위한 도구입니다. 위치 기반 서비스의 이용약관을 위반하거나
+        타인을 속이는 목적으로 사용하지 않도록 주의해 주세요.
+      </p>
+    </div>
+  </section>
+
+  <section id="download" class="download">
+    <div class="wrap download-inner">
+      <h2>지금 바로 시작해 보세요</h2>
+      <p>Google Play에서 "위치 변경"을 검색하거나 아래 버튼으로 이동하세요.</p>
+      <a class="btn btn-primary btn-large" href="https://play.google.com/store/apps/details?id=com.locationchange.app" id="play-store-link" target="_blank" rel="noopener">Google Play에서 다운로드</a>
+    </div>
+  </section>
+
+</main>
+
+<footer id="contact" class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <div class="brand">
+        <img src="assets/icon/icon-512.png" alt="" class="brand-icon">
+        <span>위치 변경</span>
+      </div>
+      <p class="muted">Android GPS 모의 위치 변경 앱</p>
+    </div>
+    <div class="footer-links">
+      <a href="https://choi-yeongchan1.github.io/location-change-privacy/" target="_blank" rel="noopener">개인정보처리방침</a>
+      <a href="mailto:happyone603@gmail.com">문의: happyone603@gmail.com</a>
+    </div>
+  </div>
+  <p class="copyright wrap">© 2026 Choi-YeongChan1. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
